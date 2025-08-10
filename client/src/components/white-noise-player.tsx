@@ -68,9 +68,14 @@ const WhiteNoisePlayer = ({ className }: WhiteNoisePlayerProps) => {
     };
   }, [timer, isPlaying]);
 
-  const handlePlay = () => {
-    audioRef.current?.play();
-    setIsPlaying(true);
+  const handlePlay = async () => {
+    try {
+      await audioRef.current?.play();
+      setIsPlaying(true);
+    } catch (error) {
+      console.error('Error playing audio:', error);
+      setIsPlaying(false);
+    }
   };
 
   const handlePause = () => {
