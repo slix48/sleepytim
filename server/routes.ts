@@ -26,14 +26,17 @@ export async function registerRoutes(app: Express): Promise<Server> {
 
   app.put("/api/user", async (req, res) => {
     try {
-      const updates = insertUserSchema.parse(req.body);
+      console.log("User update request body:", req.body);
+      const updates = insertUserSchema.partial().parse(req.body);
       const user = await storage.updateUser(DEFAULT_USER_ID, updates);
       if (!user) {
         return res.status(404).json({ message: "User not found" });
       }
       res.json(user);
     } catch (error) {
-      res.status(400).json({ message: "Invalid user data" });
+      console.error("User update error:", error);
+      const errorMessage = error instanceof Error ? error.message : "Unknown error";
+      res.status(400).json({ message: "Invalid user data", error: errorMessage });
     }
   });
 
