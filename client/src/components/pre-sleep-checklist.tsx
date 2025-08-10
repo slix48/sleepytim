@@ -20,7 +20,7 @@ const PreSleepChecklist = () => {
       icon: Phone,
       time: "2 hours before bed",
       title: "Reduce Blue Light Exposure",
-      description: "Blue light suppresses melatonin production by up to 50%. Use night mode or blue light glasses.",
+      description: "Blue light suppresses melatonin production by up to 50%. Use blue light filters or glasses.",
       citation: "Harvard Health, 2020",
       color: "sleep-blue",
     },

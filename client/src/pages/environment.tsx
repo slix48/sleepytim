@@ -30,7 +30,7 @@ const Environment = () => {
       value: environmentData.blueLight,
       status: environmentData.blueLight === "low" ? "good" : "warning",
       color: "sleep-warning",
-      action: "Enable Night Mode",
+      action: "Use Blue Light Filters",
       citation: "Harvard Health Publishing, 2020",
       science: "Blue light suppresses melatonin production by up to 50%, delaying sleep onset.",
     },
