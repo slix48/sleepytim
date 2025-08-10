@@ -1,6 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Thermometer, Lightbulb, Volume2, Droplets, CheckCircle, AlertTriangle, Quote } from "lucide-react";
+import WhiteNoisePlayer from "@/components/white-noise-player";
 
 const Environment = () => {
   // Mock environment data - in a real app, this would come from sensors or user input
@@ -235,6 +236,9 @@ const Environment = () => {
           </div>
         </CardContent>
       </Card>
+
+      {/* White Noise Player */}
+      <WhiteNoisePlayer />
     </div>
   );
 };
