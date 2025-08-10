@@ -1,0 +1,89 @@
+Core Goal:
+Guide users from what to do before bed, to the optimal sleep environment, to a smart morning alarm and routine, all backed by peer-reviewed scientific research on sleep.
+
+Key Features:
+
+Pre-Sleep Checklist
+
+Actions to take 2 hours, 1 hour, and 30 minutes before bed.
+
+Science-based guidance on light exposure, screen use, caffeine cut-off times, and relaxation techniques.
+
+Optimal Sleep Environment Setup
+
+Room temperature recommendations (scientifically optimal 60–67°F / 15.6–19.4°C).
+
+Lighting adjustments (complete darkness or dim warm lights before bed).
+
+Noise control options (white noise, pink noise, earplugs).
+
+Bedding material suggestions based on thermal regulation studies.
+
+Personalized Sleep Schedule
+
+Ask for wake-up goal → calculate best bedtime using 90-minute sleep cycle theory.
+
+Adjust schedule for consistency (same wake time daily).
+
+Smart Alarm
+
+Wake users during light sleep within a chosen time window.
+
+Gentle alarm sounds that increase volume gradually.
+
+Morning Routine Coach
+
+Science-backed steps: morning sunlight exposure, hydration, light stretching, mindfulness.
+
+Progress Tracking
+
+Users log sleep duration, quality, and how they feel upon waking.
+
+Weekly analytics with improvement tips.
+
+Scientific Sources:
+
+National Sleep Foundation (sleepfoundation.org)
+
+CDC Sleep and Sleep Disorders guidelines
+
+Peer-reviewed studies from journals like Sleep and Journal of Clinical Sleep Medicine
+
+Stanford Center for Sleep Sciences and Medicine
+
+Design:
+
+Calming, minimalist UI with dark mode default.
+
+Blue and soft gray palette to promote relaxation.
+
+Smooth animations for transitions.
+
+Fully responsive for all Android screen sizes.
+
+Technical Stack:
+
+React Native for Android app compatibility.
+
+Local storage for user preferences (AsyncStorage).
+
+Option to integrate cloud backup (Firebase).
+
+Notifications API for bedtime reminders and morning alarms.
+
+Play Store Prep:
+
+Include an app icon and splash screen.
+
+Follow Google Play Store guidelines for privacy and permissions.
+
+Build signed APK/AAB for submission.
+
+Implement GDPR-compliant privacy policy.
+
+Extra:
+
+Include citations or “Learn More” links to the scientific studies behind each recommendation.
+
+Add an offline mode so the app works without internet.
+
