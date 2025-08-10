@@ -4,24 +4,24 @@
 @tailwind utilities;
 
 :root {
-  --background: hsl(222, 84%, 5%);
-  --foreground: hsl(220, 11%, 96%);
-  --card: hsl(220, 13%, 18%);
-  --card-foreground: hsl(220, 11%, 96%);
-  --popover: hsl(222, 84%, 5%);
-  --popover-foreground: hsl(220, 11%, 96%);
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(220, 13%, 18%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(220, 13%, 18%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(220, 13%, 18%);
   --primary: hsl(217, 91%, 60%);
   --primary-foreground: hsl(0, 0%, 100%);
-  --secondary: hsl(217, 19%, 27%);
-  --secondary-foreground: hsl(220, 11%, 96%);
-  --muted: hsl(215, 14%, 34%);
-  --muted-foreground: hsl(217, 10%, 64%);
-  --accent: hsl(217, 19%, 27%);
+  --secondary: hsl(210, 40%, 96%);
+  --secondary-foreground: hsl(220, 13%, 18%);
+  --muted: hsl(210, 40%, 96%);
+  --muted-foreground: hsl(215, 16%, 47%);
+  --accent: hsl(210, 40%, 96%);
   --accent-foreground: hsl(217, 91%, 60%);
-  --destructive: hsl(0, 63%, 31%);
+  --destructive: hsl(0, 84%, 60%);
   --destructive-foreground: hsl(0, 0%, 100%);
-  --border: hsl(217, 19%, 27%);
-  --input: hsl(217, 19%, 27%);
+  --border: hsl(214, 32%, 91%);
+  --input: hsl(214, 32%, 91%);
   --ring: hsl(217, 91%, 60%);
   --chart-1: hsl(217, 91%, 60%);
   --chart-2: hsl(189, 100%, 42%);
@@ -29,16 +29,16 @@
   --chart-4: hsl(162, 86%, 40%);
   --chart-5: hsl(334, 82%, 34%);
   
-  /* Sleep-specific colors */
+  /* Sleep-specific colors - Light Mode */
   --sleep-navy: hsl(220, 26%, 14%);
   --sleep-blue: hsl(217, 91%, 60%);
   --sleep-teal: hsl(189, 100%, 42%);
-  --sleep-gray: hsl(215, 14%, 34%);
-  --sleep-light-gray: hsl(217, 10%, 64%);
-  --sleep-text: hsl(220, 11%, 96%);
-  --sleep-bg: hsl(222, 84%, 5%);
-  --sleep-card: hsl(220, 13%, 18%);
-  --sleep-border: hsl(217, 19%, 27%);
+  --sleep-gray: hsl(210, 40%, 96%);
+  --sleep-light-gray: hsl(215, 16%, 47%);
+  --sleep-text: hsl(220, 13%, 18%);
+  --sleep-bg: hsl(0, 0%, 100%);
+  --sleep-card: hsl(0, 0%, 100%);
+  --sleep-border: hsl(214, 32%, 91%);
   --sleep-success: hsl(162, 76%, 36%);
   --sleep-warning: hsl(38, 92%, 50%);
   
@@ -48,27 +48,7 @@
   --radius: 1rem;
 }
 
-.dark {
-  --background: hsl(222, 84%, 5%);
-  --foreground: hsl(220, 11%, 96%);
-  --card: hsl(220, 13%, 18%);
-  --card-foreground: hsl(220, 11%, 96%);
-  --popover: hsl(222, 84%, 5%);
-  --popover-foreground: hsl(220, 11%, 96%);
-  --primary: hsl(217, 91%, 60%);
-  --primary-foreground: hsl(0, 0%, 100%);
-  --secondary: hsl(217, 19%, 27%);
-  --secondary-foreground: hsl(220, 11%, 96%);
-  --muted: hsl(215, 14%, 34%);
-  --muted-foreground: hsl(217, 10%, 64%);
-  --accent: hsl(217, 19%, 27%);
-  --accent-foreground: hsl(217, 91%, 60%);
-  --destructive: hsl(0, 63%, 31%);
-  --destructive-foreground: hsl(0, 0%, 100%);
-  --border: hsl(217, 19%, 27%);
-  --input: hsl(217, 19%, 27%);
-  --ring: hsl(217, 91%, 60%);
-}
+
 
 @layer base {
   * {
