@@ -4,43 +4,43 @@
 @tailwind utilities;
 
 :root {
-  --background: hsl(0, 0%, 100%);
-  --foreground: hsl(220, 13%, 18%);
-  --card: hsl(0, 0%, 100%);
-  --card-foreground: hsl(220, 13%, 18%);
-  --popover: hsl(0, 0%, 100%);
-  --popover-foreground: hsl(220, 13%, 18%);
-  --primary: hsl(217, 91%, 60%);
+  --background: hsl(210, 15%, 99%);
+  --foreground: hsl(220, 10%, 40%);
+  --card: hsl(210, 20%, 98%);
+  --card-foreground: hsl(220, 10%, 40%);
+  --popover: hsl(210, 20%, 98%);
+  --popover-foreground: hsl(220, 10%, 40%);
+  --primary: hsl(217, 40%, 75%);
   --primary-foreground: hsl(0, 0%, 100%);
-  --secondary: hsl(210, 40%, 96%);
-  --secondary-foreground: hsl(220, 13%, 18%);
-  --muted: hsl(210, 40%, 96%);
-  --muted-foreground: hsl(215, 16%, 47%);
-  --accent: hsl(210, 40%, 96%);
-  --accent-foreground: hsl(217, 91%, 60%);
-  --destructive: hsl(0, 84%, 60%);
+  --secondary: hsl(210, 25%, 96%);
+  --secondary-foreground: hsl(220, 10%, 40%);
+  --muted: hsl(210, 25%, 96%);
+  --muted-foreground: hsl(215, 10%, 65%);
+  --accent: hsl(210, 25%, 96%);
+  --accent-foreground: hsl(217, 40%, 75%);
+  --destructive: hsl(0, 40%, 75%);
   --destructive-foreground: hsl(0, 0%, 100%);
-  --border: hsl(214, 32%, 91%);
-  --input: hsl(214, 32%, 91%);
-  --ring: hsl(217, 91%, 60%);
-  --chart-1: hsl(217, 91%, 60%);
-  --chart-2: hsl(189, 100%, 42%);
-  --chart-3: hsl(38, 92%, 50%);
-  --chart-4: hsl(162, 86%, 40%);
-  --chart-5: hsl(334, 82%, 34%);
+  --border: hsl(214, 20%, 95%);
+  --input: hsl(214, 20%, 95%);
+  --ring: hsl(217, 40%, 75%);
+  --chart-1: hsl(217, 40%, 75%);
+  --chart-2: hsl(189, 50%, 70%);
+  --chart-3: hsl(38, 40%, 75%);
+  --chart-4: hsl(162, 30%, 65%);
+  --chart-5: hsl(334, 30%, 70%);
   
-  /* Sleep-specific colors - Light Mode */
-  --sleep-navy: hsl(220, 26%, 14%);
-  --sleep-blue: hsl(217, 91%, 60%);
-  --sleep-teal: hsl(189, 100%, 42%);
-  --sleep-gray: hsl(210, 40%, 96%);
-  --sleep-light-gray: hsl(215, 16%, 47%);
-  --sleep-text: hsl(220, 13%, 18%);
-  --sleep-bg: hsl(0, 0%, 100%);
-  --sleep-card: hsl(0, 0%, 100%);
-  --sleep-border: hsl(214, 32%, 91%);
-  --sleep-success: hsl(162, 76%, 36%);
-  --sleep-warning: hsl(38, 92%, 50%);
+  /* Sleep-specific colors - Light & Easy on Eyes */
+  --sleep-navy: hsl(220, 15%, 35%);
+  --sleep-blue: hsl(217, 40%, 75%);
+  --sleep-teal: hsl(189, 50%, 70%);
+  --sleep-gray: hsl(210, 25%, 98%);
+  --sleep-light-gray: hsl(215, 10%, 65%);
+  --sleep-text: hsl(220, 10%, 40%);
+  --sleep-bg: hsl(210, 15%, 99%);
+  --sleep-card: hsl(210, 20%, 98%);
+  --sleep-border: hsl(214, 20%, 95%);
+  --sleep-success: hsl(162, 30%, 65%);
+  --sleep-warning: hsl(38, 40%, 75%);
   
   --font-sans: 'Inter', sans-serif;
   --font-serif: Georgia, serif;
