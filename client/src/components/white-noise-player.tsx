@@ -24,6 +24,7 @@ const WhiteNoisePlayer = ({ className }: WhiteNoisePlayerProps) => {
     if (!audio) return;
 
     const handleLoadedMetadata = () => {
+      console.log('Audio loaded, duration:', audio.duration);
       setDuration(audio.duration);
     };
 
@@ -32,18 +33,35 @@ const WhiteNoisePlayer = ({ className }: WhiteNoisePlayerProps) => {
     };
 
     const handleEnded = () => {
+      console.log('Audio ended');
       setIsPlaying(false);
       setCurrentTime(0);
+    };
+
+    const handleError = (e: Event) => {
+      console.error('Audio error:', e, audio.error);
+      setIsPlaying(false);
+    };
+
+    const handleCanPlay = () => {
+      console.log('Audio can play');
     };
 
     audio.addEventListener('loadedmetadata', handleLoadedMetadata);
     audio.addEventListener('timeupdate', handleTimeUpdate);
     audio.addEventListener('ended', handleEnded);
+    audio.addEventListener('error', handleError);
+    audio.addEventListener('canplay', handleCanPlay);
+
+    // Load the audio
+    audio.load();
 
     return () => {
       audio.removeEventListener('loadedmetadata', handleLoadedMetadata);
       audio.removeEventListener('timeupdate', handleTimeUpdate);
       audio.removeEventListener('ended', handleEnded);
+      audio.removeEventListener('error', handleError);
+      audio.removeEventListener('canplay', handleCanPlay);
     };
   }, []);
 
@@ -70,8 +88,20 @@ const WhiteNoisePlayer = ({ className }: WhiteNoisePlayerProps) => {
 
   const handlePlay = async () => {
     try {
-      await audioRef.current?.play();
+      console.log('Attempting to play audio...');
+      const audio = audioRef.current;
+      if (!audio) {
+        console.error('Audio element not found');
+        return;
+      }
+      
+      console.log('Audio readyState:', audio.readyState);
+      console.log('Audio src:', audio.src);
+      console.log('Audio duration:', audio.duration);
+      
+      await audio.play();
       setIsPlaying(true);
+      console.log('Audio playing successfully');
     } catch (error) {
       console.error('Error playing audio:', error);
       setIsPlaying(false);
@@ -112,14 +142,24 @@ const WhiteNoisePlayer = ({ className }: WhiteNoisePlayerProps) => {
           </div>
         </div>
 
-        <audio ref={audioRef} src={whiteNoiseUrl} loop preload="metadata" />
+        <audio 
+          ref={audioRef} 
+          src={whiteNoiseUrl} 
+          loop 
+          preload="metadata"
+          onLoadStart={() => console.log('Audio load started')}
+          onLoadedData={() => console.log('Audio data loaded')}
+        />
 
         {/* Main Controls */}
         <div className="space-y-6">
           {/* Play/Pause and Progress */}
           <div className="flex items-center space-x-4">
             <Button
-              onClick={togglePlayPause}
+              onClick={() => {
+                console.log('Play button clicked, isPlaying:', isPlaying);
+                togglePlayPause();
+              }}
               size="lg"
               className="w-14 h-14 rounded-full bg-sleep-teal/20 hover:bg-sleep-teal/30 border border-sleep-teal/30"
               variant="ghost"
