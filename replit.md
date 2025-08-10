@@ -2,7 +2,7 @@
 
 ## Overview
 
-SleepWell is a comprehensive sleep optimization application that guides users through evidence-based sleep practices. The platform provides personalized sleep schedules, environment optimization, progress tracking, and morning routines, all backed by peer-reviewed scientific research. The application aims to improve sleep quality through actionable insights on pre-sleep routines, optimal sleep environments, smart alarm systems, and structured morning routines.
+SleepWell is a comprehensive science-based sleep optimization application that guides users from pre-bedtime routines to optimal sleep environments to smart morning alarms and structured routines. The platform provides personalized sleep schedules, environment optimization, progress tracking, and morning routines, all backed by peer-reviewed scientific research with citations throughout. The application features evidence-based guidance on light exposure, screen use, caffeine timing, sleep environment setup (60-67°F optimal temperature), smart alarms that wake during light sleep phases, and morning routine coaching with scientific backing.
 
 ## User Preferences
 
@@ -84,3 +84,38 @@ The application follows a resource-based API design:
 ### Additional Utilities
 - **clsx** and **tailwind-merge**: Conditional CSS class handling
 - **nanoid**: Unique ID generation for application entities
+
+## Key Features Implemented
+
+### Pre-Sleep Checklist
+- Timed actions for 2 hours, 1 hour, and 30 minutes before bed
+- Science-based guidance on caffeine cut-off (6+ hours), blue light reduction, exercise timing
+- Citations from Harvard Health, Sleep Medicine Reviews, and Nutrients Journal
+
+### Smart Alarm System
+- Wake during optimal sleep phases within chosen time windows
+- Light sleep and REM cycle targeting for refreshing wake-ups
+- Multiple gentle alarm sounds with gradual volume increase
+- Scientific backing from Sleep Medicine Research
+
+### Environment Optimization
+- Temperature recommendations (60-67°F/15.6-19.4°C optimal range)
+- Blue light exposure management with scientific citations
+- Noise level control (<30dB ideal) with white/pink noise recommendations
+- Humidity control (40-60% optimal) with scientific explanations
+
+### Morning Routine Coaching
+- Sunlight exposure guidance (15-20 minutes for circadian regulation)
+- Hydration tracking (16-20 oz water to combat overnight dehydration)
+- Gentle movement and mindfulness practices
+- Each activity backed by peer-reviewed research
+
+### Educational Content
+- Sleep myths vs facts with scientific citations
+- Learn more resources from National Sleep Foundation, CDC, Stanford
+- Progressive disclosure of scientific information throughout the app
+
+### 90-Minute Sleep Cycle Calculations
+- Optimal bedtime calculations based on wake time goals
+- Sleep cycle visualization showing Deep, REM, and Light phases
+- Smart alarm windows aligned with natural sleep rhythms

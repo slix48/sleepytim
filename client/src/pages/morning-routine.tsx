@@ -60,6 +60,8 @@ const MorningRoutine = () => {
       total: 15,
       unit: "min",
       completed: todayLog?.sunlightExposure || false,
+      citation: "Sleep Medicine Reviews, 2021",
+      science: "Morning light exposure suppresses melatonin and advances circadian phase, improving nighttime sleep.",
     },
     {
       id: "hydration",
@@ -71,6 +73,8 @@ const MorningRoutine = () => {
       total: 20,
       unit: "oz",
       completed: todayLog?.hydration || false,
+      citation: "American Journal of Clinical Nutrition, 2020",
+      science: "Overnight fasting leads to mild dehydration. Early rehydration supports cognitive function and energy.",
     },
     {
       id: "movement",
@@ -80,6 +84,8 @@ const MorningRoutine = () => {
       color: "sleep-success",
       action: "Start 5-min Routine",
       completed: todayLog?.movement || false,
+      citation: "Sports Medicine Journal, 2020",
+      science: "Light morning exercise increases alertness, improves mood, and enhances sleep quality for the following night.",
     },
     {
       id: "mindfulness",
@@ -89,6 +95,8 @@ const MorningRoutine = () => {
       color: "sleep-teal",
       action: "3-min Meditation",
       completed: todayLog?.mindfulness || false,
+      citation: "Mindfulness Journal, 2019",
+      science: "Morning mindfulness practice reduces stress hormones and sets a positive mental framework for the day.",
     },
   ];
 

@@ -2,6 +2,7 @@ import { Moon } from "lucide-react";
 import SleepStatusCards from "@/components/sleep-status-cards";
 import QuickActions from "@/components/quick-actions";
 import FAQSection from "@/components/faq-section";
+import SleepMythsFacts from "@/components/sleep-myths-facts";
 
 const Dashboard = () => {
   return (
@@ -21,6 +22,9 @@ const Dashboard = () => {
 
       {/* Quick Actions */}
       <QuickActions />
+
+      {/* Sleep Myths & Facts */}
+      <SleepMythsFacts />
 
       {/* FAQ Section */}
       <FAQSection />

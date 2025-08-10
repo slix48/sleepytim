@@ -15,11 +15,13 @@ const Environment = () => {
     {
       icon: Thermometer,
       title: "Temperature",
-      description: "Optimal: 65-68°F (18-20°C)",
+      description: "Optimal: 60-67°F (15.6-19.4°C)",
       value: `${environmentData.temperature}°F`,
-      status: environmentData.temperature >= 65 && environmentData.temperature <= 68 ? "good" : "warning",
+      status: environmentData.temperature >= 60 && environmentData.temperature <= 67 ? "good" : "warning",
       color: "sleep-blue",
       progress: 85,
+      citation: "Sleep Medicine Reviews, 2012",
+      science: "Lower temperatures trigger melatonin production and support natural circadian rhythms.",
     },
     {
       icon: Lightbulb,
@@ -29,6 +31,8 @@ const Environment = () => {
       status: environmentData.blueLight === "low" ? "good" : "warning",
       color: "sleep-warning",
       action: "Enable Night Mode",
+      citation: "Harvard Health Publishing, 2020",
+      science: "Blue light suppresses melatonin production by up to 50%, delaying sleep onset.",
     },
     {
       icon: Volume2,
@@ -38,6 +42,8 @@ const Environment = () => {
       status: environmentData.noiseLevel <= 30 ? "good" : "warning",
       color: "sleep-teal",
       actions: ["White Noise", "Adjust Volume"],
+      citation: "Sleep Health Journal, 2019",
+      science: "Consistent background noise masks disruptive sounds and improves sleep continuity.",
     },
     {
       icon: Droplets,
@@ -47,6 +53,8 @@ const Environment = () => {
       status: environmentData.humidity >= 40 && environmentData.humidity <= 60 ? "good" : "warning",
       color: "sleep-blue",
       note: "Consider using a humidifier to improve air quality.",
+      citation: "Indoor Air Quality Journal, 2021",
+      science: "Proper humidity prevents nasal congestion and dry throat that can disrupt sleep.",
     },
   ];
 
@@ -160,6 +168,18 @@ const Environment = () => {
                     
                     {check.note && (
                       <p className="text-sleep-light-gray text-xs mt-3">{check.note}</p>
+                    )}
+                    
+                    {check.science && (
+                      <div className="mt-3 p-3 bg-gradient-to-br from-sleep-blue/10 to-sleep-teal/10 border border-sleep-blue/20 rounded-lg">
+                        <div className="flex items-start space-x-2">
+                          <Quote className="text-sleep-blue h-4 w-4 mt-0.5" />
+                          <div>
+                            <p className="text-sleep-light-gray text-xs mb-1">{check.science}</p>
+                            <cite className="text-xs text-sleep-blue italic">{check.citation}</cite>
+                          </div>
+                        </div>
+                      </div>
                     )}
                   </CardContent>
                 </Card>

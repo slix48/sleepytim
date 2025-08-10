@@ -10,12 +10,16 @@ import { calculateOptimalBedtime, formatTime, getOptimalWakeWindows } from "@/li
 import { apiRequest } from "@/lib/queryClient";
 import { queryClient } from "@/lib/queryClient";
 import { useToast } from "@/hooks/use-toast";
+import PreSleepChecklist from "@/components/pre-sleep-checklist";
+import SmartAlarm from "@/components/smart-alarm";
 import type { User } from "@shared/schema";
 
 const Schedule = () => {
   const [isEditing, setIsEditing] = useState(false);
   const [wakeTime, setWakeTime] = useState("");
   const [sleepDuration, setSleepDuration] = useState("");
+  const [alarmEnabled, setAlarmEnabled] = useState(true);
+  const [alarmSound, setAlarmSound] = useState("gentle-waves");
   const { toast } = useToast();
 
   const { data: user, isLoading } = useQuery<User>({
@@ -240,6 +244,18 @@ const Schedule = () => {
           </div>
         </CardContent>
       </Card>
+
+      {/* Pre-Sleep Checklist */}
+      <PreSleepChecklist />
+
+      {/* Smart Alarm */}
+      <SmartAlarm 
+        wakeTime={user.wakeTime}
+        isEnabled={alarmEnabled}
+        alarmSound={alarmSound}
+        onToggle={setAlarmEnabled}
+        onSoundChange={setAlarmSound}
+      />
     </div>
   );
 };
