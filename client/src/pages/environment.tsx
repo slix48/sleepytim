@@ -6,7 +6,7 @@ const Environment = () => {
   // Mock environment data - in a real app, this would come from sensors or user input
   const environmentData = {
     temperature: 67,
-    blueLight: "high",
+
     noiseLevel: 25,
     humidity: 35,
   };
@@ -23,17 +23,7 @@ const Environment = () => {
       citation: "Sleep Medicine Reviews, 2012",
       science: "Lower temperatures trigger melatonin production and support natural circadian rhythms.",
     },
-    {
-      icon: Lightbulb,
-      title: "Blue Light",
-      description: "Reduce 2 hours before bed",
-      value: environmentData.blueLight,
-      status: environmentData.blueLight === "low" ? "good" : "warning",
-      color: "sleep-warning",
-      action: "Use Blue Light Filters",
-      citation: "Harvard Health Publishing, 2020",
-      science: "Blue light suppresses melatonin production by up to 50%, delaying sleep onset.",
-    },
+
     {
       icon: Volume2,
       title: "Noise Level",
@@ -41,7 +31,7 @@ const Environment = () => {
       value: `${environmentData.noiseLevel} dB`,
       status: environmentData.noiseLevel <= 30 ? "good" : "warning",
       color: "sleep-teal",
-      actions: ["White Noise", "Adjust Volume"],
+      actions: ["Soundproofing", "Adjust Volume"],
       citation: "Sleep Health Journal, 2019",
       science: "Consistent background noise masks disruptive sounds and improves sleep continuity.",
     },
@@ -66,20 +56,8 @@ const Environment = () => {
       price: "$30-80",
       color: "sleep-blue",
     },
-    {
-      title: "White Noise Machine",
-      description: "Mask disruptive sounds and improve sleep quality.",
-      impact: "Recommended",
-      price: "$25-60",
-      color: "sleep-teal",
-    },
-    {
-      title: "Blue Light Glasses",
-      description: "Reduce blue light exposure from screens.",
-      impact: "Quick Fix",
-      price: "$15-40",
-      color: "sleep-warning",
-    },
+
+
   ];
 
   return (
@@ -138,14 +116,7 @@ const Environment = () => {
                       </div>
                     )}
                     
-                    {check.action && (
-                      <Button 
-                        className={`w-full mt-3 bg-${check.color}/20 hover:bg-${check.color}/30 border border-${check.color}/30 text-${check.color}`}
-                        variant="ghost"
-                      >
-                        {check.action}
-                      </Button>
-                    )}
+
                     
                     {check.actions && (
                       <div className="flex items-center space-x-2 mt-3">

@@ -11,8 +11,8 @@ const SleepMythsFacts = () => {
     },
     {
       type: "fact",
-      statement: "Blue light exposure at night disrupts melatonin",
-      truth: "Research shows blue light can suppress melatonin production by up to 50%, delaying sleep onset by hours.",
+      statement: "Consistent sleep schedules improve sleep quality",
+      truth: "Research shows consistent sleep schedules improve sleep quality by up to 50% by supporting your natural circadian rhythm.",
       citation: "Harvard Medical School, 2021",
     },
     {

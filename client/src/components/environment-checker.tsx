@@ -21,7 +21,7 @@ const EnvironmentChecker = () => {
     },
     {
       icon: Lightbulb,
-      title: "Blue Light",
+      title: "Lighting",
       description: "Reduce 2 hours before bed",
       value: environmentData.blueLight,
       status: environmentData.blueLight === "low" ? "good" : "warning",

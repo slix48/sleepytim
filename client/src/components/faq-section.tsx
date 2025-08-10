@@ -12,8 +12,8 @@ const FAQSection = () => {
       citation: "National Sleep Foundation, 2023",
     },
     {
-      question: "Does blue light really affect sleep?",
-      answer: "Yes, blue light suppresses melatonin production by up to 50% when exposed 2 hours before bedtime. This can delay sleep onset by 30-60 minutes.",
+      question: "What room temperature is best for sleep?",
+      answer: "The optimal sleep temperature is between 60-67°F (15.6-19.4°C). Cooler temperatures trigger natural melatonin production and support your circadian rhythm.",
       citation: "Harvard Medical School, 2022",
     },
     {

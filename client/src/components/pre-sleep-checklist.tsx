@@ -15,15 +15,7 @@ const PreSleepChecklist = () => {
       citation: "Sleep Medicine Reviews, 2013",
       color: "sleep-warning",
     },
-    {
-      id: "screens-2h",
-      icon: Phone,
-      time: "2 hours before bed",
-      title: "Reduce Blue Light Exposure",
-      description: "Blue light suppresses melatonin production by up to 50%. Use blue light filters or glasses.",
-      citation: "Harvard Health, 2020",
-      color: "sleep-blue",
-    },
+
     {
       id: "exercise",
       icon: Lightbulb,
