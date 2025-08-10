@@ -6,7 +6,7 @@ const Environment = () => {
   // Mock environment data - in a real app, this would come from sensors or user input
   const environmentData = {
     temperature: 67,
-
+    lighting: "bright",
     noiseLevel: 25,
     humidity: 35,
   };
@@ -23,7 +23,16 @@ const Environment = () => {
       citation: "Sleep Medicine Reviews, 2012",
       science: "Lower temperatures trigger melatonin production and support natural circadian rhythms.",
     },
-
+    {
+      icon: Lightbulb,
+      title: "Lighting",
+      description: "Dim lights 2 hours before bed",
+      value: environmentData.lighting,
+      status: environmentData.lighting === "dim" ? "good" : "warning",
+      color: "sleep-warning",
+      citation: "Journal of Clinical Medicine, 2021",
+      science: "Dim lighting signals your brain to produce melatonin naturally, preparing your body for sleep.",
+    },
     {
       icon: Volume2,
       title: "Noise Level",
@@ -31,7 +40,7 @@ const Environment = () => {
       value: `${environmentData.noiseLevel} dB`,
       status: environmentData.noiseLevel <= 30 ? "good" : "warning",
       color: "sleep-teal",
-      actions: ["Soundproofing", "Adjust Volume"],
+
       citation: "Sleep Health Journal, 2019",
       science: "Consistent background noise masks disruptive sounds and improves sleep continuity.",
     },
@@ -56,8 +65,20 @@ const Environment = () => {
       price: "$30-80",
       color: "sleep-blue",
     },
-
-
+    {
+      title: "Dimmer Switches",
+      description: "Control bedroom lighting levels throughout the evening.",
+      impact: "Medium Impact",
+      price: "$20-50",
+      color: "sleep-warning",
+    },
+    {
+      title: "Warm Light Bulbs",
+      description: "Use 2700K warm white bulbs instead of cool white.",
+      impact: "Easy Fix",
+      price: "$10-25",
+      color: "sleep-teal",
+    },
   ];
 
   return (
@@ -118,24 +139,7 @@ const Environment = () => {
                     
 
                     
-                    {check.actions && (
-                      <div className="flex items-center space-x-2 mt-3">
-                        <Button 
-                          className={`flex-1 bg-${check.color}/20 hover:bg-${check.color}/30 border border-${check.color}/30 text-${check.color}`}
-                          variant="ghost"
-                        >
-                          <Volume2 className="h-4 w-4 mr-2" />
-                          {check.actions[0]}
-                        </Button>
-                        <Button 
-                          variant="ghost"
-                          size="icon"
-                          className="bg-sleep-bg border-sleep-border text-sleep-light-gray hover:text-sleep-text"
-                        >
-                          <Volume2 className="h-4 w-4" />
-                        </Button>
-                      </div>
-                    )}
+
                     
                     {check.note && (
                       <p className="text-sleep-light-gray text-xs mt-3">{check.note}</p>
